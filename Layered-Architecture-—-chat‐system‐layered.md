@@ -3,7 +3,7 @@
 <!--StartFragment--><html><head></head><body><h1>Layered Architecture — <code>chat-system-layered</code></h1>
 <p>A classic <strong>N-tier / layered</strong> Spring Boot implementation of the chat system, organized around a strict one-way dependency flow: <code>presentation → application → domain ← infrastructure</code>.</p>
 <h2>Purpose</h2>
-<p>Demonstrates a conventional, synchronous request/response architecture with clean separation of concerns and textbook dependency-inversion between the domain and infrastructure layers.</p>
+<p>Demonstrates a conventional, synchronous request/response architecture with clean separation of concerns and dependency-inversion between the domain and infrastructure layers.</p>
 <h2>Tech stack</h2>
 <ul>
 <li>Spring Boot 3.2.5, Java 21</li>
