@@ -20,7 +20,7 @@ Three workload levels were used: **Low, Medium, and High**.
  
 | Workload | Concurrent Users (VUs) | Rooms | Message Rate per User | Approx. Theoretical Offered Rate |
 |---|---|---|---|---|
-| Low | 150 | 15 | ~15 msg/s/user | ~2,250 msg/s |
+| Low | 150 | 15 | 15 msg/s/user | ~2,250 msg/s |
 | Medium | 200 | 20 | 20 msg/s/user | ~4,000 msg/s |
 | High | 250 | 25 | 25 msg/s/user | ~6,250 msg/s |
  
